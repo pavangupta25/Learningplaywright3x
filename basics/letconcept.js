@@ -11,5 +11,5 @@ printtest();
 
 function printtest()
 {
-    console.log("testpass");
+    console.log("testgithubpush");
 }
